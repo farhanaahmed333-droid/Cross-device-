@@ -80,7 +80,7 @@ function connect() {
   if (manuallyClosed) return;
   const nativeApp = Boolean(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
   const socketUrl = nativeApp
-    ? "wss://cross-device-connect.onrender.com"
+    ? "wss://cross-device-connect-qje8.onrender.com"
     : (location.protocol === "https:" ? "wss:" : "ws:") + "//" + location.host;
 
   try {
