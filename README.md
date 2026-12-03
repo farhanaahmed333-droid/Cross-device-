@@ -34,7 +34,7 @@ The GitHub Actions workflow at `.github/workflows/android-apk.yml` builds a Capa
 
 After a successful workflow:
 1. Open the completed **Build Android APK** workflow run.
-2. Download the generated debug APK artifact.
+2. Download the **you-and-me-debug-apk** artifact.
 3. Extract `app-debug.apk` and install it on an Android device.
 
 The Android wrapper connects to the existing Render WebSocket service at `wss://cross-device-connect-qje8.onrender.com`.
