@@ -1,8 +1,8 @@
 {
-  "name": "cross-device-connection-starter",
+  "name": "you-and-me",
   "version": "0.1.0",
   "private": true,
-  "description": "Minimal room-based real-time connection prototype for two browser devices",
+  "description": "You and Me — elegant real-time room pairing for connected devices",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
