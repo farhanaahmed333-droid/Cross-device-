@@ -1,4 +1,4 @@
-# Cross-device Connect
+# You and Me
 
 A mobile-friendly room-pairing app for connecting two or more devices and exchanging live messages over a secure WebSocket connection.
 
@@ -16,28 +16,28 @@ The pairing code is generated randomly by the server. Rooms are kept briefly aft
 
 Requires Node.js 18 or newer.
 
-\`\`\`bash
+```bash
 npm install
 npm test
 npm start
-\`\`\`
+```
 
-Open \`http://localhost:3000\` in two browser windows or devices on the same network. Both devices must use the same server address and pairing code.
+Open `http://localhost:3000` in two browser windows or devices on the same network. Both devices must use the same server address and pairing code.
 
 ## Deploy
 
-The Render web service runs \`node server.js\` and serves both the web app and WebSocket endpoint from the same origin. HTTPS/WSS is used automatically on the hosted site. The \`/health\` endpoint provides a simple service health check.
+The existing Render web service runs `node server.js` and serves both the web app and WebSocket endpoint from the same origin. HTTPS/WSS is used automatically on the hosted site. The `/health` endpoint provides a simple service health check.
 
 ## Android APK
 
-The GitHub Actions workflow at \`.github/workflows/android-apk.yml\` builds a Capacitor Android debug APK. It runs on pushes to \`main\` and can also be started manually from the Actions tab.
+The GitHub Actions workflow at `.github/workflows/android-apk.yml` builds a Capacitor Android debug APK. It runs on pushes to `main` and can also be started manually from the Actions tab.
 
 After a successful workflow:
 1. Open the completed **Build Android APK** workflow run.
-2. Download the \`cross-device-connect-debug-apk\` artifact.
-3. Extract \`app-debug.apk\` and install it on an Android device.
+2. Download the generated debug APK artifact.
+3. Extract `app-debug.apk` and install it on an Android device.
 
-The Android wrapper connects to \`wss://cross-device-connect.onrender.com\`.
+The Android wrapper connects to the existing Render WebSocket service at `wss://cross-device-connect-qje8.onrender.com`.
 
 ## Security and limitations
 
