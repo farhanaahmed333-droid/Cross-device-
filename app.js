@@ -186,7 +186,7 @@ $("copyCode").addEventListener("click", async () => {
 
 $("shareCode").addEventListener("click", async () => {
   if (!activeRoom) return;
-  const shareData = { title: "Cross-device Connect", text: "Join my room with this pairing code: " + activeRoom, url: location.href };
+  const shareData = { title: "You and Me", text: "Join my room with this pairing code: " + activeRoom, url: location.href };
   if (navigator.share) {
     try { await navigator.share(shareData); } catch (error) { if (error.name !== "AbortError") notify("Sharing is unavailable on this device."); }
   } else {
