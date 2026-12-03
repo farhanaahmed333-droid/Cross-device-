@@ -3,84 +3,84 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="Connect your devices with a private room code and send messages in real time.">
-  <title>Cross-device Connect</title>
+  <meta name="theme-color" content="#071b19">
+  <meta name="description" content="You and Me — bring your devices together in one beautiful, real-time space.">
+  <title>You and Me — Together, in sync</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
   <main class="shell">
     <header class="topbar">
-      <div class="brand-mark" aria-hidden="true">↔</div>
-      <div>
-        <p class="eyebrow">YOUR DEVICES, CONNECTED</p>
-        <h1>Cross-device <span>Connect</span></h1>
-      </div>
+      <a class="brand" href="#" aria-label="You and Me home">
+        <span class="brand-mark" aria-hidden="true"><span>Y</span><i>&</i><span>M</span></span>
+        <span class="brand-copy"><strong>You <em>and</em> Me</strong><small>TOGETHER, IN SYNC</small></span>
+      </a>
       <div class="connection-pill" aria-live="polite">
         <span id="dot" class="dot"></span>
         <span id="status">Connecting</span>
       </div>
     </header>
 
-    <section class="intro">
-      <p class="eyebrow">QUICK PAIRING</p>
-      <h2>One code. Two devices.</h2>
-      <p>Create a room on one device, then enter its code on the other. Keep both devices online to stay connected.</p>
+    <section class="hero">
+      <div class="hero-kicker"><span class="kicker-line"></span> YOUR OWN LITTLE CONNECTION <span class="kicker-line"></span></div>
+      <h1>Two devices.<br><span>One beautiful</span> connection.</h1>
+      <p class="hero-copy">Bring your screens together. Create a private room, share its code, and let every message arrive in real time.</p>
+      <div class="hero-orbit" aria-hidden="true"><span class="orbit-core">Y<span>&</span>M</span><i class="orbit-dot dot-a"></i><i class="orbit-dot dot-b"></i><i class="orbit-dot dot-c"></i></div>
     </section>
 
-    <section class="pair-card" aria-labelledby="pair-title">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">STEP 1</p>
-          <h2 id="pair-title">Create or join a room</h2>
-        </div>
-        <span class="secure-label"><span aria-hidden="true">●</span> TLS connection</span>
-      </div>
-      <button id="createRoom" class="primary-button" type="button">＋ Create a new room</button>
-      <div class="separator"><span>OR JOIN WITH A CODE</span></div>
-      <form id="joinForm" class="join-row">
-        <label class="visually-hidden" for="room">8-character pairing code</label>
-        <input id="room" name="room" maxlength="8" minlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ENTER CODE" required>
-        <button class="secondary-button" type="submit">Join room</button>
-      </form>
-      <div id="roomPanel" class="room-panel" hidden>
-        <div>
-          <p class="eyebrow">YOUR PAIRING CODE</p>
+    <section class="workspace" aria-label="Connect your devices">
+      <article class="panel pair-panel" aria-labelledby="pair-title">
+        <div class="panel-top"><span class="step-number">01</span><span class="panel-label">START TOGETHER</span><span class="panel-spark" aria-hidden="true">✦</span></div>
+        <h2 id="pair-title">Make a connection</h2>
+        <p class="panel-copy">Create a room on this device, or join one that is already waiting for you.</p>
+        <button id="createRoom" class="primary-button" type="button"><span class="button-icon">＋</span><span>Create a new room</span><span class="button-arrow">↗</span></button>
+        <div class="separator"><span>OR JOIN WITH A CODE</span></div>
+        <form id="joinForm" class="join-row">
+          <label class="visually-hidden" for="room">8-character pairing code</label>
+          <input id="room" name="room" maxlength="8" minlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ENTER CODE" required>
+          <button class="secondary-button" type="submit">Join <span>→</span></button>
+        </form>
+        <div id="roomPanel" class="room-panel" hidden>
+          <div class="room-panel-heading"><span class="tiny-label">YOUR ROOM CODE</span><span class="live-tag"><i></i> READY</span></div>
           <strong id="roomCode" class="room-code">--------</strong>
+          <div class="room-actions">
+            <button id="copyCode" class="utility-button" type="button">▢ Copy code</button>
+            <button id="shareCode" class="utility-button" type="button">↗ Share</button>
+          </div>
+          <p id="roomInfo" class="room-info">Waiting for another device…</p>
         </div>
-        <div class="room-actions">
-          <button id="copyCode" class="icon-button" type="button">Copy code</button>
-          <button id="shareCode" class="icon-button" type="button">Share</button>
-        </div>
-        <p id="roomInfo" class="room-info">Waiting for another device…</p>
-      </div>
-    </section>
+        <div class="panel-footnote"><span class="shield">◇</span> Encrypted in transit with a secure connection</div>
+      </article>
 
-    <section class="chat-card" aria-labelledby="chat-title">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">STEP 2</p>
-          <h2 id="chat-title">Live connection</h2>
+      <article class="panel chat-panel" aria-labelledby="chat-title">
+        <div class="panel-top"><span class="step-number">02</span><span class="panel-label">STAY IN THE MOMENT</span><span class="device-count" id="deviceCount">0 devices</span></div>
+        <div class="chat-heading"><div><h2 id="chat-title">The shared space</h2><p class="panel-copy">A live line between your devices.</p></div><span class="chat-orb" aria-hidden="true">✧</span></div>
+        <div class="chat-window">
+          <div id="emptyState" class="empty-state">
+            <span class="empty-art" aria-hidden="true"><i>⌁</i><b>✦</b></span>
+            <strong>Your conversation starts here</strong>
+            <p>Create a room or enter a code<br>to bring your devices together.</p>
+          </div>
+          <ol id="messages" class="messages" aria-live="polite" aria-relevant="additions"></ol>
         </div>
-        <span id="deviceCount" class="device-count">0 devices</span>
-      </div>
-      <div id="emptyState" class="empty-state">
-        <div class="empty-icon" aria-hidden="true">⌁</div>
-        <strong>Your devices will appear here</strong>
-        <p>Create a room or join with a pairing code to start.</p>
-      </div>
-      <ol id="messages" class="messages" aria-live="polite" aria-relevant="additions"></ol>
-      <form id="messageForm" class="message-form">
-        <label class="visually-hidden" for="message">Message</label>
-        <input id="message" name="message" maxlength="4000" placeholder="Connect to a room to send a message" autocomplete="off" disabled>
-        <button id="sendButton" class="send-button" type="submit" disabled aria-label="Send message">↑</button>
-      </form>
-      <p class="chat-hint">Messages are delivered live to every device in this room.</p>
+        <form id="messageForm" class="message-form">
+          <label class="visually-hidden" for="message">Message</label>
+          <input id="message" name="message" maxlength="4000" placeholder="Connect to a room to send a message" autocomplete="off" disabled>
+          <button id="sendButton" class="send-button" type="submit" disabled aria-label="Send message">↑</button>
+        </form>
+        <p class="chat-hint"><span>✦</span> Messages appear live on every connected device.</p>
+      </article>
     </section>
 
     <footer>
-      <p><strong>Privacy note:</strong> Pairing codes are temporary room keys, not user authentication. Messages are protected in transit by HTTPS/WSS but are not end-to-end encrypted. Do not send passwords or sensitive information.</p>
-      <p class="footer-meta">Cross-device Connect · Prototype</p>
+      <div class="footer-brand"><span class="footer-mark">Y&M</span><span>You and Me</span></div>
+      <p class="privacy-note"><strong>A little note on privacy:</strong> Room codes are temporary keys, not account authentication. Messages are protected in transit but are not end-to-end encrypted or saved as chat history. Please don't send passwords or sensitive information.</p>
+      <p class="footer-meta">MADE FOR THE MOMENTS THAT CONNECT US</p>
     </footer>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
   </main>
